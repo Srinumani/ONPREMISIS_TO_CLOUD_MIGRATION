@@ -1,0 +1,15 @@
+{
+	"name": "dfmigrationdev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1afdc6c5-6853-4edb-8119-dd1e85335a6a",
+		"tenantId": "03f20445-a7cf-4d1d-bfd6-2a985e337cda"
+	}
+}
