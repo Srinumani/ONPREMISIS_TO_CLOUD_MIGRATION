@@ -82,12 +82,14 @@
 									"partitionOption": "None"
 								},
 								"sink": {
-									"type": "ParquetSink",
+									"type": "DelimitedTextSink",
 									"storeSettings": {
 										"type": "AzureBlobFSWriteSettings"
 									},
 									"formatSettings": {
-										"type": "ParquetWriteSettings"
+										"type": "DelimitedTextWriteSettings",
+										"quoteAllText": true,
+										"fileExtension": ".txt"
 									}
 								},
 								"enableStaging": false,
@@ -118,7 +120,7 @@
 							],
 							"outputs": [
 								{
-									"referenceName": "ADLS_PARQUET",
+									"referenceName": "ONPREMISI_TO_ADLS_CSV",
 									"type": "DatasetReference",
 									"parameters": {
 										"TableName": {
